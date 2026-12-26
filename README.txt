@@ -1,10 +1,11 @@
-# EEVV — Site de la communauté (version 1.5)
+# EEVV — Site de la communauté (version 2.0)
 
 ## Fichiers
 - index.html : contenu de la page.
 - styles.css : design.
 - script.js : menu mobile, année et lecture de la Bible.
 - bible.js : texte de la Bible (traduction J. N. Darby).
+- backend.js : liaison avec Supabase (base, connexion, fichiers).
 - README.txt : ce fichier.
 
 ## Ouvrir le site
@@ -15,4 +16,4 @@ Envoyez les fichiers à la racine du dépôt (branche main), puis « Commit chan
 
 ## À savoir
 - Les horaires, le nom du pasteur, les adresses et les départements restent à confirmer par les responsables.
-- L'administration, l'espace média et les publications ne sont pas inclus : ils demandent une base de données (Supabase).
+- Administration et espace média : liens en bas de page, avec un compte créé dans Supabase et autorisé comme « admin » ou « media ».

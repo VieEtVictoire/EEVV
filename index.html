@@ -23,7 +23,7 @@
       <a href="#pensee">Pensée du jour</a>
       <a href="#programmes">Programmes</a>
       <a href="#actualites">Actualités</a>
-      
+      <a href="#medias">Médias</a>
       <a href="#departements">Départements</a>
       <a href="#contact" class="nav-contact">Nous trouver</a>
     </nav>
@@ -109,6 +109,18 @@
     </section>
   </div>
 <div class="view" data-view="departements">
+    <section class="section-wrap" id="medias">
+      <h2 class="m-titre">Médias</h2>
+      <form id="mform" hidden>
+        <select id="mcat" aria-label="Rubrique"><option>Affiche</option><option>Photo du dimanche</option><option>Direct</option><option>Vidéo archive</option><option>Message du pasteur</option><option>Activité à venir</option></select>
+        <input id="mtitre" placeholder="Titre" aria-label="Titre">
+        <input id="mtexte" placeholder="Lien https:// ou détails" aria-label="Lien ou détails">
+        <input id="mfile" type="file" accept="image/*,video/mp4,video/webm" multiple aria-label="Images ou vidéo">
+        <button>Publier</button><p id="metat" role="status"></p>
+      </form>
+      <div id="mlist"><p>Aucune publication pour le moment.</p></div>
+    </section>
+
     <section class="departments section-wrap" id="departements">
       <div class="section-kicker">La vie de l'église</div>
       <h1 data-k="t7ff55c5436">Nos départements</h1>
@@ -133,10 +145,12 @@
 
   <footer class="site-footer">
     <a class="brand footer-brand" href="#accueil"><span class="brand-mark">EEVV</span><span class="brand-copy"><strong>Église Évangélique</strong><small>Vie et Victoire</small></span></a>
-    <p>© <span id="year"></span> EEVV · Tous droits réservés. Version 1.5</p>
+    <p>© <span id="year"></span> EEVV · Tous droits réservés. Version 2.0 · <a href="#admin" style="color:inherit">Administration</a> · <a href="#media" style="color:inherit">Espace média</a></p>
     <a href="#contenu" class="back-top">Retour en haut ↑</a>
   </footer>
-  <script src="bible.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="backend.js"></script>
+<script src="bible.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
