@@ -2,10 +2,11 @@
 <html lang="fr">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="Site de présentation de l'Église Évangélique Vie et Victoire (EEVV).">
   <meta name="theme-color" content="#702d3c">
   <title>EEVV — Église Évangélique Vie et Victoire</title>
+  <meta name="claude:search" content="Site web de l’Église Évangélique Vie et Victoire (EEVV). On y consulte la présentation, les programmes, les actualités, les départements et les adresses. Style bordeaux et or.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -19,37 +20,41 @@
     <nav class="main-nav" id="mainNav" aria-label="Navigation principale">
       <a href="#accueil">Accueil</a>
       <a href="#eglise">Notre église</a>
+      <a href="#pensee">Pensée du jour</a>
       <a href="#programmes">Programmes</a>
       <a href="#actualites">Actualités</a>
+      
       <a href="#departements">Départements</a>
       <a href="#contact" class="nav-contact">Nous trouver</a>
     </nav>
   </header>
 
   <main id="contenu">
+<div class="view" data-view="accueil">
     <section class="hero" id="accueil">
       <div class="hero-overlay"></div>
       <div class="hero-content">
-        <p class="eyebrow">Bienvenue à l'EEVV</p>
-        <h1>Une église, une famille,<br><em>une vie de victoire.</em></h1>
-        <p class="hero-lead">Découvrez l'Église Évangélique Vie et Victoire, ses activités et les informations pratiques pour nous rejoindre.</p>
+        <p class="eyebrow" data-k="tb6f724451b">Bienvenue à l'EEVV</p>
+        <h1 data-k="t8c0b531ab0">Une église, une famille,<br><em>une vie de victoire.</em></h1>
+        <p class="hero-lead" data-k="td5a6da1d97">Découvrez l'Église Évangélique Vie et Victoire, ses activités et les informations pratiques pour nous rejoindre.</p>
         <div class="hero-actions">
           <a class="button button-gold" href="#eglise">Découvrir l'église</a>
           <a class="button button-outline" href="#programmes">Voir les programmes</a>
         </div>
       </div>
-      <div class="hero-note"><span class="note-line"></span><span>Lubumbashi · République démocratique du Congo</span></div>
+      <div class="hero-note"><span class="note-line"></span><span data-k="t14ff42f2ba">Lubumbashi · République démocratique du Congo</span></div>
     </section>
-
+  </div>
+<div class="view" data-view="eglise">
     <section class="welcome section-wrap" id="eglise">
       <div class="section-kicker">Qui sommes-nous ?</div>
       <div class="welcome-grid">
         <div>
-          <h2>Bienvenue dans la famille <span>EEVV.</span></h2>
+          <h1 data-k="tb676de9bd9">Bienvenue dans la famille <span data-k="t5c3cdc4b42">EEVV.</span></h1>
         </div>
         <div class="welcome-copy">
-          <p>Nous sommes l'Église Évangélique Vie et Victoire. Ce site vous permet de découvrir notre église, de consulter les programmes communiqués et de retrouver nos lieux de rassemblement.</p>
-          <p class="muted">La présentation détaillée, l'histoire, la vision et la mission seront ajoutées après validation par les responsables de l'église.</p>
+          <p data-k="t69556b56dc">Nous sommes l'Église Évangélique Vie et Victoire. Ce site vous permet de découvrir notre église, de consulter nos programmes et de retrouver nos lieux de rassemblement.</p>
+          
           <a class="text-link" href="#contact">Retrouver nos adresses <span>→</span></a>
         </div>
       </div>
@@ -58,63 +63,80 @@
     <section class="pastor-band">
       <div class="pastor-inner">
         <div class="pastor-symbol">✦</div>
-        <div><p class="eyebrow light">Responsable pastoral</p><h2>Pasteur Pierre Ilunga</h2><p>Information communiquée pour cette maquette, à confirmer avant publication officielle.</p></div>
+        <div><p class="eyebrow light" data-k="tf46fee6c15">Responsable pastoral</p><h2 data-k="t0c085ca682">Pasteur Pierre Ilunga</h2><p data-k="t2ca99ab75e">Église Évangélique Vie et Victoire</p></div>
       </div>
+    </section>
+  </div>
+<div class="view" data-view="programmes">
+    <section class="section-wrap pensee" id="pensee">
+      <h1 data-k="pj-titre">Pensée du jour</h1>
+      <p class="pj-verset" data-k="pj-pensee">La pensée du pasteur sera publiée ici.</p>
+      <h3>Conseil</h3><p data-k="pj-conseil">Aucun conseil pour le moment.</p>
+      <h3>Motivation</h3><p data-k="pj-motivation">Aucun message de motivation pour le moment.</p>
+      <h2>Bible</h2>
+      <p>Traduction J. N. Darby</p>
+      <div class="bible-nav"><label>Livre <select id="livre"></select></label><label>Chapitre <select id="chapitre"></select></label></div>
+      <ol id="versets"></ol>
     </section>
 
     <section class="programs section-wrap" id="programmes">
       <div class="section-heading">
-        <div><div class="section-kicker">Retrouvons-nous</div><h2>Nos programmes</h2></div>
-        <p>Les horaires ci-dessous reprennent les informations communiquées pour la préparation du site. Ils devront être validés par les responsables avant le lancement public.</p>
+        <div><div class="section-kicker">Retrouvons-nous</div><h1 data-k="t77732e5544">Nos programmes</h1></div>
+        <p data-k="t78a80fddab">Nos rendez-vous de la semaine.</p>
       </div>
       <div class="schedule-grid">
-        <article class="schedule-card featured"><span class="day">DIMANCHE</span><h3>Culte dominical</h3><p class="time">08h30 — 11h30</p><span class="schedule-icon">✦</span></article>
-        <article class="schedule-card"><span class="day">DIMANCHE</span><h3>Rencontre des jeunes</h3><p class="time">11h45 — 12h45</p></article>
-        <article class="schedule-card"><span class="day">LUNDI · MARDI · JEUDI</span><h3>Temps de prière</h3><p class="time">06h00 — 07h15</p></article>
-        <article class="schedule-card"><span class="day">MARDI</span><h3>Prière des mamans</h3><p class="time">15h00 — 17h00</p></article>
-        <article class="schedule-card"><span class="day">MERCREDI</span><h3>Enseignement</h3><p class="time">15h30 — 18h30</p></article>
-        <article class="schedule-card"><span class="day">VENDREDI</span><h3>Réunion de prière</h3><p class="time">15h30 — 18h30</p></article>
+        <article class="schedule-card featured"><span class="day" data-k="tc14edb1b4f">DIMANCHE</span><h3 data-k="tc2ba66acb4">Culte dominical</h3><p class="time" data-k="tce28b68100">08h30 — 11h30</p><span class="schedule-icon">✦</span></article>
+        <article class="schedule-card"><span class="day" data-k="tc14edb1b4f">DIMANCHE</span><h3 data-k="tc1de3053f3">Rencontre des jeunes</h3><p class="time" data-k="tea1b62431a">11h45 — 12h45</p></article>
+        <article class="schedule-card"><span class="day" data-k="tbdf20b4a17">LUNDI · MARDI · JEUDI</span><h3 data-k="t039bae0d93">Temps de prière</h3><p class="time" data-k="t537ebfbd04">06h00 — 07h15</p></article>
+        <article class="schedule-card"><span class="day" data-k="ta06d5eaeef">MARDI</span><h3 data-k="t9984a879bf">Prière des mamans</h3><p class="time" data-k="t0b993053b3">15h00 — 17h00</p></article>
+        <article class="schedule-card"><span class="day" data-k="t83e1f94e67">MERCREDI</span><h3 data-k="t9b221307e7">Enseignement</h3><p class="time" data-k="t45d6eee6c4">15h30 — 18h30</p></article>
+        <article class="schedule-card"><span class="day" data-k="t9c75fda521">VENDREDI</span><h3 data-k="t866b429811">Réunion de prière</h3><p class="time" data-k="t45d6eee6c4">15h30 — 18h30</p></article>
       </div>
     </section>
-
+  </div>
+<div class="view" data-view="actualites">
     <section class="news-section" id="actualites">
       <div class="section-wrap">
         <div class="section-heading">
-          <div><div class="section-kicker">Restez informés</div><h2>Actualités & annonces</h2></div>
-          <p>Les communications officielles de l'église seront affichées dans cette rubrique.</p>
+          <div><div class="section-kicker">Restez informés</div><h1 data-k="tbed90b8574">Actualités & annonces</h1></div>
+          <p data-k="tb74e93f0bc">Les communications officielles de l’église.</p>
         </div>
         <div class="empty-news">
           <div class="empty-icon">✉</div>
-          <div><h3>Les prochaines annonces arrivent ici.</h3><p>Aucune annonce publique n'a encore été ajoutée à cette maquette. Nous attendons les contenus validés par les responsables.</p></div>
+          <div><h3 data-k="t9d80660465">Pas encore d’annonce</h3><p data-k="t307e0bccb3">Aucune annonce pour le moment. Revenez bientôt.</p></div>
         </div>
       </div>
     </section>
-
+  </div>
+<div class="view" data-view="departements">
     <section class="departments section-wrap" id="departements">
       <div class="section-kicker">La vie de l'église</div>
-      <h2>Nos départements</h2>
-      <p class="section-intro">Les départements et leurs présentations seront publiés après confirmation de la liste officielle et des responsables.</p>
+      <h1 data-k="t7ff55c5436">Nos départements</h1>
+      <p class="section-intro" data-k="tf19257da10">Des équipes au service de la vie de l’église.</p>
       <div class="department-list">
-        <span>Chorale</span><span>Louange</span><span>Intercession et prière</span><span>Évangélisation</span><span class="pending">Liste à compléter</span>
+        <span data-k="tc4eba7ce5d">Chorale</span><span data-k="tc4797ddce5">Louange</span><span data-k="tbf668b216f">Intercession et prière</span><span data-k="t9ade53343f">Évangélisation</span>
       </div>
     </section>
-
+  </div>
+<div class="view" data-view="contact">
     <section class="contact-section" id="contact">
       <div class="section-wrap contact-grid">
-        <div><div class="section-kicker light">Nous rendre visite</div><h2>Nous serons heureux<br>de vous accueillir.</h2><p>Retrouvez les lieux de rassemblement communiqués pour cette maquette. Veuillez confirmer les informations avant diffusion.</p></div>
+        <div><div class="section-kicker light">Nous rendre visite</div><h1 data-k="t0936308c33">Nous serons heureux<br>de vous accueillir.</h1><p data-k="t429d63b68b">Retrouvez nos lieux de rassemblement à Lubumbashi.</p></div>
         <div class="locations">
-          <article class="location-card"><span class="location-number">01</span><div><h3>Église principale</h3><p>8 avenue Lukafu, commune de Kamalondo<br>Lubumbashi, RDC</p></div></article>
-          <article class="location-card"><span class="location-number">02</span><div><h3>Maison d'accueil / annexe</h3><p>UNILU / La Bonté 3, 20 avenue des Aviateurs<br>Référence : terminus Texaco, Lubumbashi</p></div></article>
+          <article class="location-card"><span class="location-number">01</span><div><h3 data-k="tab12007b54">Église principale</h3><p data-k="t6adf2d9769">8 avenue Lukafu, commune de Kamalondo<br>Lubumbashi, RDC</p></div></article>
+          <article class="location-card"><span class="location-number">02</span><div><h3 data-k="t71cff8b0df">Maison d'accueil / annexe</h3><p data-k="t5e4e90b6b0">UNILU / La Bonté 3, 20 avenue des Aviateurs<br>Référence : terminus Texaco, Lubumbashi</p></div></article>
         </div>
       </div>
     </section>
-  </main>
+  </div>
+</main>
 
   <footer class="site-footer">
     <a class="brand footer-brand" href="#accueil"><span class="brand-mark">EEVV</span><span class="brand-copy"><strong>Église Évangélique</strong><small>Vie et Victoire</small></span></a>
-    <p>© <span id="year"></span> EEVV · Tous droits réservés.</p>
-    <a href="#accueil" class="back-top">Retour en haut ↑</a>
+    <p>© <span id="year"></span> EEVV · Tous droits réservés. Version 1.5</p>
+    <a href="#contenu" class="back-top">Retour en haut ↑</a>
   </footer>
-  <script src="script.js"></script>
+  <script src="bible.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
